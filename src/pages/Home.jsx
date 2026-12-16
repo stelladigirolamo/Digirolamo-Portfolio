@@ -5,9 +5,9 @@ function Home() {
 
   return (
     <div className="p-8">
-        <img src="images/flower.jpg" className="w-40 rounded-full" />
+        <img src="images/Stella-Photo.jpg" className="w-40 rounded-full" />
       <h1 className="text-5xl font-bold">Stella</h1>
-      <p className="text-xl">One sentence about you.</p>
+      <p className="text-xl">Welcome to my portfolio. I am a student at Oakland Tech.</p>
       <button onClick={() => setClicks(clicks + 1)} >
         Clicks: {clicks} times
       </button>
