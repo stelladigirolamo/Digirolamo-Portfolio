@@ -3,7 +3,7 @@ function About() {
     <div className="p-8">
   <h2 className="text-3xl font-bold mb-6">About Me</h2>
   <div className="grid grid-cols-3 gap-6">
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="bg-blue-100 rounded-lg shadow p-6">
       <h3 className="text-xl font-bold">Hobbies</h3>
       <ul className="text-gray-600 mt-2">
         <li>Backstage crew</li>
@@ -12,7 +12,7 @@ function About() {
         <li>Journalism</li>
       </ul>
     </div>
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="bg-blue-100 rounded-lg shadow p-6">
       <h3 className="text-xl font-bold">Recommendations (Linked)</h3>
       <ul className="text-gray-600 mt-2">
         <li><a href="https://maps.app.goo.gl/zVmkSrVgC5tYa7W16" target="_blank" rel="noopener noreferrer">Redwood Park</a></li>

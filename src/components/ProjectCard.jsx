@@ -2,7 +2,7 @@ import projects from '../data/project'
 
 function ProjectCard(props) {
   return (
-    <div className="bg-white rounded-lg shadow p-4">
+    <div className="bg-blue-100 rounded-lg shadow p-4">
       <img src={props.image} className="rounded w-full" />
       <h3 className="text-xl font-bold mt-3">{props.title}</h3>
       <p className="text-sm text-gray-400">{props.date}</p>
